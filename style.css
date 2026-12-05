@@ -275,3 +275,8 @@ h1 span {
   *, *::before, *::after { animation: none !important; transition: none !important; scroll-behavior: auto !important; }
   .js .reveal { opacity: 1; transform: none; }
 }
+.card-link {
+  display: inline-block; margin-top: 16px; font-size: .85rem; font-weight: 600;
+  color: #8be0bd; border-bottom: 1px solid transparent; transition: .2s;
+}
+.card-link:hover { border-color: #8be0bd; }
