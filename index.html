@@ -3,8 +3,8 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="description" content="Raina Shakir - Electrical Engineering student portfolio">
-  <title>Raina Shakir | Electrical Engineering</title>
+  <meta name="description" content="Raina - Electrical Engineering student portfolio">
+  <title>Raina | Electrical Engineering</title>
   <meta http-equiv="Content-Security-Policy"
     content="default-src 'self'; script-src 'self'; style-src 'self' https://fonts.googleapis.com; font-src https://fonts.gstatic.com; img-src 'self' data:; base-uri 'none'; form-action 'none'">
   <meta name="theme-color" content="#1c5b4a">
@@ -31,10 +31,10 @@
   <main>
     <section id="home" class="hero hero-bg container">
       <div class="hero-copy">
-        <p class="eyebrow">ELECTRICAL ENGINEERING • EMBEDDED • DIGITAL DESIGN</p>
+        <p class="eyebrow">ELECTRICAL ENGINEERING • EMBEDDED • VLSI • DIGITAL DESIGN</p>
         <h1>Building at the intersection of <span>hardware & intelligence.</span></h1>
         <p class="lead">
-          I'm Raina Shakir, an Electrical Engineering student at PIEAS interested in
+          I'm Raina, an Electrical Engineering student at PIEAS interested in
           embedded systems, VLSI, digital design, industrial automation, and machine learning.
         </p>
         <div class="hero-actions">
@@ -71,19 +71,25 @@
       <div class="about-grid">
         <div>
           <p class="big-text">
-            I learn best by building: from PCB-level hardware and sensor interfacing
+            I learn best by building: from PCB-level hardware and circuit debugging
             to LabVIEW data acquisition and machine learning models.
           </p>
           <p>
-            I'm pursuing a BS Electrical Engineering at the Pakistan Institute of Engineering
-            and Applied Sciences (PIEAS), Islamabad, from 2023–2027. My interests sit between
-            physical hardware and intelligent systems, especially embedded control, digital design,
-            VLSI, and industrial automation.
+            I've always been curious about how things work, which naturally led me to Electrical
+            Engineering. I'm a BS Electrical Engineering student at PIEAS (2023–2027) with a growing
+            interest in embedded systems, digital design, and VLSI. What excites me most is turning
+            ideas into something real, whether that's building hardware, debugging a circuit, or
+            seeing a project finally come to life.
+          </p>
+          <p>
+            My work ranges from a Class AB power amplifier, a surge protection circuit, and a SAP-1
+            computer on PCB to LabVIEW-based data acquisition and machine learning projects.
           </p>
         </div>
         <div class="info-card">
-          <div><span>Education</span><strong>BS Electrical Engineering</strong><small>PIEAS, Islamabad • 2023–2027</small></div>
-          <div><span>Based in</span><strong>Islamabad, Pakistan</strong></div>
+          <div><span>Education</span><strong>BS Electrical Engineering</strong><small>PIEAS • 2023–2027</small></div>
+          <div><span>Studying in</span><strong>Islamabad, Pakistan</strong></div>
+          <div><span>From</span><strong>Chashma, Mianwali, Punjab</strong></div>
           <div><span>Currently exploring</span><strong>Embedded • VLSI • ML</strong></div>
         </div>
       </div>
@@ -99,20 +105,18 @@
         <div class="featured-project">
           <div class="project-number">01</div>
           <div class="project-content">
-            <p class="project-type">INDUSTRIAL INTERNSHIP • CONTROL SYSTEMS</p>
-            <h3>RO Filter & Sparkling Water Machine</h3>
+            <p class="project-type">MACHINE LEARNING • HEALTHCARE DATA</p>
+            <h3>Disease Prediction from Medical Data</h3>
             <p>
-              Designed the sensing and control side of a water treatment machine around a
-              custom STM32H743IIT6 PLC. Interfaced an ADS1115 external ADC over I²C with
-              pH and TDS sensors, and controlled 24 V solenoid valves through a MOSFET driver
-              with flyback protection.
+              Worked with a real-world healthcare dataset of 100,000 records to predict diabetes.
+              Performed exploratory data analysis and preprocessing, then compared Logistic Regression,
+              Random Forest, SVM, and XGBoost.
             </p>
             <p>
-              Prototyped the pH subsystem on an ESP32-S3 with a 20×4 I²C LCD, fixed ADC
-              settings at 12-bit / 3.3 V, reduced noise using a median filter, and prepared
-              P&ID-style block diagrams for the project report.
+              XGBoost performed best with 97.06% accuracy, 80.74% F1, and 97.58% ROC-AUC. Completed
+              during my Machine Learning internship at CodeAlpha.
             </p>
-            <div class="tags"><span>STM32</span><span>ESP32-S3</span><span>ADS1115</span><span>I²C</span><span>C/C++</span></div>
+            <div class="tags"><span>Python</span><span>Scikit-learn</span><span>XGBoost</span><span>Pandas</span><span>EDA</span></div>
           </div>
         </div>
 
@@ -135,24 +139,24 @@
 
           <article class="project-card">
             <span class="card-number">04</span>
-            <p class="project-type">MACHINE LEARNING</p>
-            <h3>Disease Prediction from Medical Data</h3>
-            <p>Worked with a 100,000-record dataset for diabetes prediction. Performed EDA and preprocessing, then compared Logistic Regression, Random Forest, SVM, and XGBoost. XGBoost achieved 97.06% accuracy, 80.74% F1, and 97.58% ROC-AUC.</p>
-            <div class="tags"><span>Python</span><span>Scikit-learn</span><span>XGBoost</span><span>Pandas</span></div>
-          </article>
-
-          <article class="project-card">
-            <span class="card-number">05</span>
             <p class="project-type">DEEP LEARNING</p>
             <h3>Handwritten Character Recognition</h3>
             <p>Built a CNN to classify handwritten digits and characters using MNIST/EMNIST, including preprocessing, model training, evaluation, and confusion-matrix analysis.</p>
             <div class="tags"><span>TensorFlow</span><span>Keras</span><span>OpenCV</span><span>CNN</span></div>
           </article>
 
+          <article class="project-card">
+            <span class="card-number">05</span>
+            <p class="project-type">MACHINE LEARNING • FINTECH</p>
+            <h3>Credit Scoring Model</h3>
+            <p>Built predictive models for loan default risk, comparing Logistic Regression and Random Forest and tuning performance using F1-score and ROC-AUC.</p>
+            <div class="tags"><span>Python</span><span>Scikit-learn</span><span>Random Forest</span></div>
+          </article>
+
           <article class="project-card small-card">
             <p class="project-type">INSTRUMENTATION</p>
             <h3>LabVIEW Water Level Indicator</h3>
-            <p>Simulated threshold-based water-level alerts using while loops, shift registers, and LED indicators.</p>
+            <p>Simulated an automatic tank that fills, resets, and shows low/high level alerts on LEDs, using while loops, shift registers, and comparison logic.</p>
             <div class="tags"><span>LabVIEW</span><span>DAQ</span></div>
           </article>
 
@@ -173,8 +177,9 @@
           <article class="project-card small-card">
             <p class="project-type">MACHINE LEARNING</p>
             <h3>Student Performance Analysis</h3>
-            <p>Applied linear regression to a 1,000-student dataset, achieving an R² of 0.88.</p>
+            <p>Predicted math scores for 1,000 students with linear regression (R² of 0.88). Reading and writing scores turned out to be the strongest predictors.</p>
             <div class="tags"><span>Python</span><span>Regression</span></div>
+            <a class="card-link" href="https://github.com/rainashakir467-collab/Student-Performance-Analysis" target="_blank" rel="noopener">View on GitHub ↗</a>
           </article>
         </div>
       </div>
@@ -187,10 +192,10 @@
       </div>
       <div class="skills-grid">
         <div class="skill-group"><h3>Programming</h3><div class="skill-list"><span>C / C++</span><span>Python</span></div></div>
-        <div class="skill-group"><h3>Embedded</h3><div class="skill-list"><span>ESP32</span><span>STM32</span><span>I²C</span><span>Sensor interfacing</span></div></div>
+        <div class="skill-group"><h3>Embedded</h3><div class="skill-list"><span>ESP32</span><span>STM32</span><span>Microcontrollers</span><span>Sensor interfacing</span></div></div>
         <div class="skill-group"><h3>Engineering tools</h3><div class="skill-list"><span>MATLAB</span><span>LTspice</span><span>Proteus</span><span>LabVIEW</span><span>PSIM</span><span>STM32CubeIDE / CubeMX</span></div></div>
         <div class="skill-group"><h3>Machine learning</h3><div class="skill-list"><span>Scikit-learn</span><span>XGBoost</span><span>TensorFlow / Keras</span><span>Pandas</span><span>NumPy</span><span>Matplotlib</span></div></div>
-        <div class="skill-group"><h3>Design exposure</h3><div class="skill-list"><span>Cadence EDA</span><span>RTL → GDSII</span><span>PCB hardware</span></div></div>
+        <div class="skill-group"><h3>Design exposure</h3><div class="skill-list"><span>Cadence EDA</span><span>RTL → GDSII</span><span>Digital hardware</span><span>PCB hardware</span></div></div>
       </div>
     </section>
 
@@ -203,17 +208,17 @@
         <div class="timeline">
           <div class="timeline-item">
             <div class="date">JUN — AUG 2026</div>
-            <div><h3>Electrical Engineering Intern</h3><p class="muted">Esforge (Pvt.) Ltd • Islamabad • 9 weeks</p><p>Control System Design & Manufacturing team. Worked on sensor interfacing, embedded control, ADC integration, actuator drivers, filtering, and system documentation for a water treatment machine.</p></div>
+            <div><h3>Electrical Engineering Intern</h3><p class="muted">Esforge (Pvt.) Ltd • Islamabad • 9 weeks</p><p>Worked within the Control System Design & Manufacturing team, assisting in circuit design, instrumentation, testing, and system integration. Gained hands-on experience with embedded systems, hardware interfacing, sensors, and industrial engineering workflows.</p></div>
           </div>
           <div class="timeline-item">
             <div class="date">2026</div>
-            <div><h3>Machine Learning Intern</h3><p class="muted">CodeAlpha • Remote</p><p>Worked on applied machine learning projects involving data preprocessing, exploratory analysis, regression, classification, and model evaluation.</p></div>
+            <div><h3>Machine Learning Intern</h3><p class="muted">CodeAlpha • Remote</p><p>Built end-to-end machine learning models, including credit scoring, disease prediction, and handwritten character recognition, with a focus on data preprocessing, exploratory analysis, and model evaluation.</p></div>
           </div>
         </div>
 
         <div class="learning-grid">
           <div><h3>Workshops & activities</h3><ul>
-            <li>Two-Day VLSI Workshop — RTL to GDSII Flow, ChipXpert</li>
+            <li>Two-Day VLSI Workshop — RTL to GDSII Design Flow, ChipXpert</li>
             <li>3-Day Machine Learning Workshop — PIEAS AI Society (PAIS) × IEEE Student Branch</li>
             <li>AI Tools Workshop — Be10x</li>
             <li>Participant in doctoral research on women engineers in Pakistan — Certificate of Appreciation, LCWU</li>
@@ -238,7 +243,7 @@
   </main>
 
   <footer class="container footer">
-    <span>© <span id="year"></span> Raina Shakir</span>
+    <span>© <span id="year"></span> Raina</span>
     <span>Designed & built as a student portfolio.</span>
   </footer>
 
