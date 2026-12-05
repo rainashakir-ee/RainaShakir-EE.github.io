@@ -1,36 +1,38 @@
-# Raina Shakir - Portfolio
+# Raina Shakir | Portfolio
 
-A free, responsive student portfolio for Raina Shakir, BS Electrical Engineering student at PIEAS.
+Personal portfolio of **Raina Shakir**, a BS Electrical Engineering student at the Pakistan Institute of Engineering and Applied Sciences (PIEAS), Islamabad (2023–2027).
 
-## Files
-- `index.html` - portfolio content (includes a Content Security Policy)
-- `style.css` - design, dark mode, animations, responsive layout
-- `script.js` - theme toggle, mobile nav, scroll progress, reveal animations, active nav link
-- `_headers` - security headers (used by Cloudflare Pages / Netlify; ignored by GitHub Pages)
-- `.gitignore` - keeps junk and secrets out of the repo
+**Live site:** https://rainashakir-ee.github.io
 
-## Free deployment with GitHub Pages
+## About
 
-1. Create a **public** repository named `YOUR-USERNAME.github.io`.
-2. Upload every file in this folder (including `.gitignore` and `_headers`).
-3. Go to **Settings → Pages → Build and deployment**, choose **Deploy from a branch**, select `main` and `/ (root)`, then save.
-4. After about a minute the site is live at `https://YOUR-USERNAME.github.io`.
-5. Tick **Enforce HTTPS** under Pages.
+I'm interested in embedded systems, VLSI, digital design, industrial automation and machine learning. I learn best by building, from PCB-level hardware and sensor interfacing to LabVIEW data acquisition and ML models.
 
-## Optional: Cloudflare Pages (adds real security headers)
+## Featured work
 
-1. Push this folder to a GitHub repository.
-2. In Cloudflare, go to Workers & Pages, then Create, then Pages, and connect the repository.
-3. Leave the build command empty and set the output directory to `/`.
-4. The `_headers` file is applied automatically.
+- **RO Filter & Sparkling Water Machine**: sensing and control for a water treatment machine on a custom STM32H743 PLC (ADS1115 ADC, pH/TDS sensors, MOSFET-driven solenoid valves), with a pH prototype on ESP32-S3
+- **THD Analysis of SPWM Inverters**: PSIM simulation and harmonic analysis
+- **SAP-1 Computer on PCB**: a simple-as-possible computer built as physical hardware
+- **Disease Prediction from Medical Data**: XGBoost reached 97.06% accuracy on a 100,000-record diabetes dataset
+- **Handwritten Character Recognition**: a CNN trained on MNIST/EMNIST
 
-## Security checklist
+More projects are on the site.
 
-- Turn on two-factor authentication on GitHub (passkey or authenticator app, not SMS) and save the recovery codes.
-- Use a long, unique password from a password manager, and secure your email account the same way.
-- Protect the `main` branch: Settings → Branches (or Rules), require pull requests and block force pushes.
-- Do not add collaborators you don't fully trust.
-- Never commit passwords, API keys, or tokens.
-- If you buy a custom domain, enable 2FA at the registrar and turn on auto-renew.
+## Skills
 
-Before publishing, update any project links and add your actual project images and repositories.
+- **Programming:** C/C++, Python
+- **Embedded:** ESP32, STM32, I²C, sensor interfacing
+- **Tools:** MATLAB, LTspice, Proteus, LabVIEW, PSIM, STM32CubeIDE
+- **Machine learning:** Scikit-learn, XGBoost, TensorFlow/Keras, Pandas, NumPy
+
+## Built with
+
+Plain HTML, CSS and JavaScript, with no frameworks or build step. It features a responsive layout, light/dark mode and scroll animations, and is hosted on GitHub Pages.
+
+## Contact
+
+- Email: raina.shakir.ee@gmail.com
+- LinkedIn: https://www.linkedin.com/in/rainashakir2005
+- GitHub: https://github.com/rainashakir-ee
+
+© Raina Shakir
